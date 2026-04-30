@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma de Investigación - Estrategias Didácticas con Tecnología</title>
+<!-- Autor -->
+    <meta name="author" content="Gerardo Pérez De La Cruz">
+    <meta name="copyright" content="© 2026 Gerardo Pérez De La Cruz">
+
+    <!-- 
+    Código desarrollado por: Gerardo Pérez De La Cruz
+    Proyecto: Álbumes de Humbe
+    Fecha: 2026
+    -->
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #FF4500 0%, #FFD700 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #00BFFF 0%, #B0E0E6 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 { font-size: 28px; margin-bottom: 10px; }
+        .header h2 { font-size: 18px; font-weight: normal; opacity: 0.9; }
+
+        .header .fecha-total {
+            margin-top: 15px;
+            background: rgba(0, 0, 255);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 14px;
+        }
+
+        .semana-nav {
+            display: flex;
+            background: #ADD8E6;
+            border-bottom: 1px solid #000000;
+            flex-wrap: wrap;
+        }
+
+        .album-btn {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+            background: #0000CD;
+            color: white;
+        }
+
+        .album-btn:hover { background: #E0E4E9; color:black; }
+
+        .album-btn.active {
+            background: LightBlue;
+            border-bottom-color: #000000;
+            color: #000000;
+        }
+
+        .contenido-album {
+            display: none;
+            padding: 30px;
+            animation: slideIn 0.5s ease;
+        }
+
+        .contenido-album.active { display: block; }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .tabla-actividades {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        .tabla-actividades th {
+            background: #FF69B4;
+            color: black;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .tabla-actividades td {
+            padding: 12px;
+            border-bottom: 1px solid #FF1493;
+        }
+
+        audio { width:300px; }
+
+        .footer {
+            background: #00FFFF;
+            color: black;
+            text-align: center;
+            padding: 20px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+<div class="header">
+    <h1>🌼 Álbumes De Humbe</h1>
+    <h2>Los álbumes más importantes de Humbe</h2>
+    <h2>CONALEP Plantel Gustavo Baz</h2>
+    <div class="fecha-total">🎵 El mejor cantante de México actualmente 🎵</div>
+</div>
+
+<div class="semana-nav">
+    <div class="album-btn active" data-album="Entropia">📌 Entropía<br><small>12-Marzo-2021</small></div>
+    <div class="album-btn" data-album="Aurora">📌 Aurora<br><small>11-Noviembre-2021</small></div>
+    <div class="album-btn" data-album="Esencia">📌 Esencia<br><small>22-Marzo-2023</small></div>
+    <div class="album-btn" data-album="Armagedon">📌 Armagedón<br><small>28-Noviembre-2024</small></div>
+    <div class="album-btn" data-album="Dueno">📌 Dueño Del Cielo<br><small>6-Diciembre-2025</small></div>
+</div>
+
+<!-- ENTROPIA -->
+<div id="Entropia" class="contenido-album active">
+<table class="tabla-actividades">
+<tr><th>Actividad</th><th>Tiempo estimado</th><th>🎵 Música</th></tr>
+
+<tr>
+<td>1. Selección y delimitación del tema</td>
+<td>1 hora</td>
+<td>
+<audio controls>
+<source src="https://gpdlc120708-hue.github.io/M-sica/1960-Humbe.mp4" type="audio/mpeg">
+</audio>
+</td>
+</tr>
+
+<tr><td>2. Búsqueda y redacción de antecedentes (5 estudios)</td><td>2 horas</td><td></td></tr>
+<tr><td>3. Planteamiento del problema</td><td>1.5 horas</td><td></td></tr>
+<tr><td>4. Formulación de preguntas de investigación</td><td>1 hora</td><td></td></tr>
+<tr><td>5. Establecimiento de objetivos</td><td>1 hora</td><td></td></tr>
+<tr><td>6. Definición de población y muestra</td><td>1 hora</td><td></td></tr>
+</table>
+</div>
+
+<!-- AURORA -->
+<div id="Aurora" class="contenido-album">
+<table class="tabla-actividades">
+<tr><th>Actividad</th><th>Tiempo</th><th>🎵 Música</th></tr>
+<tr>
+<td>Hipótesis</td>
+<td>1.5 horas</td>
+<td><audio controls><source src="musica/aurora.mp3"></audio></td>
+</tr>
+</table>
+</div>
+
+<!-- ESENCIA -->
+<div id="Esencia" class="contenido-album">
+<table class="tabla-actividades">
+<tr><th>Actividad</th><th>Tiempo</th><th>🎵 Música</th></tr>
+<tr>
+<td>Aplicación cuestionario</td>
+<td>2 horas</td>
+<td><audio controls><source src="musica/esencia.mp3"></audio></td>
+</tr>
+</table>
+</div>
+
+<!-- ARMAGEDON -->
+<div id="Armagedon" class="contenido-album">
+<table class="tabla-actividades">
+<tr><th>Actividad</th><th>Tiempo</th><th>🎵 Música</th></tr>
+<tr>
+<td>Marco teórico</td>
+<td>3 horas</td>
+<td><audio controls><source src="musica/armagedon.mp3"></audio></td>
+</tr>
+</table>
+</div>
+
+<!-- DUEÑO -->
+<div id="Dueno" class="contenido-album">
+<table class="tabla-actividades">
+<tr><th>Actividad</th><th>Tiempo</th><th>🎵 Música</th></tr>
+<tr>
+<td>Conclusiones</td>
+<td>1 hora</td>
+<td><audio controls><source src="musica/dueno.mp3"></audio></td>
+</tr>
+</table>
+</div>
+
+<div class="footer">
+<p>📚 Investigación Educativa</p>
+<p>👩‍🏫 Rosa Edith Martínez Hernández</p>
+<p>💻 Desarrollo del código: Gerardo Pérez De La Cruz</p>
+<p>📅 Fecha de entrega: 11 de abril de 2026</p>
+</div>
+
+</div>
+
+<script>
+const btns = document.querySelectorAll('.album-btn');
+const contenidos = document.querySelectorAll('.contenido-album');
+
+btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+        const album = btn.dataset.album;
+
+        btns.forEach(b => b.classList.remove('active'));
+        contenidos.forEach(c => c.classList.remove('active'));
+
+        btn.classList.add('active');
+        document.getElementById(album).classList.add('active');
+    });
+});
+</script>
+
+</body>
+</html>
